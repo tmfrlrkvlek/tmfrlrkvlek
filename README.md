@@ -8,7 +8,7 @@
   <table>
     </tr><tr align="center">
       <td> <b>kakao corp</b> </td>
-      <td> 2023.07 ~ </td>
+      <td> 2023.07 ~ 2026.11 </td>
       <td> <b>iOS Developer</b> </td>
       <td> <a href="https://www.kakaocorp.com/page/?lang=ENG&tab=all">kakao</a> </td>
     </tr>
